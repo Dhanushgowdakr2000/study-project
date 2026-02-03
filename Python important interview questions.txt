@@ -1,0 +1,776 @@
+INDEX
+
+Programs
+
+1.Write a program to reverse a string - x1x
+2.Write a program to check if a number is prime - x2x
+3.Write a program to fibonacci Series of first n numbers - x3x
+4.Write a program to get factorial of a number - x4x
+5.Write a program to Check palindrome - x5x
+6.Write a program to count the number of digits and alphabets in a string - x6x
+7.Write a program to swap two numbers - x7x
+8.Write a program to check if the number is armstrong number - x8x
+9.Write a program to remove duplicates from list - x9x
+10.Write a program to print pyramid pattern - x10x
+
+Common questions
+
+11.What are the differences between List, Tuple, Set, and Dictionary in Python? ( Built-in Data Structures in Python comparison) - x11x 
+12.What is Decorator? Explain it with example? - x12x
+13.Difference Between List Comprehension and Dict Comprehension? - x13x
+14.How is Memory Managed In Python? GM RA (Memory - simple aag ondh love story) - x14x
+15.Difference Between Generators and Iterators? With example? #key - what is it? How do u write it? - x15x
+16.What is 'init' keyword in python? - x16x
+17.Difference Between Modules and Packages in Python? #key what is it and how to write? - x17x
+18.What is range in python? - x18x
+19.What are Generators. Explain it with example? - x19x
+20.List the Mutable and Immutable data Types? - x20x
+21.What is Inheritance In Python? - x21x
+22.What is Ternary Operator in Python? Example? - x22x
+23.Difference Between Local Variable and Global Variable in Python? - x23x
+24.Difference Between Pickling and Unpickling? #key pickup - DL(Dump,Load) - x24x
+25.What is PIP in python? - x25x
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+x1x.Reverse a string? 
+
+ans-
+
+s = input("Enter a string: ")
+
+def reverse(s):
+    return s[::-1]
+
+print("Reverse of a string is :",reverse(s))
+
+
+Output
+
+Enter a string: Abhishek
+Reverse of a string is : kehsihbA
+
+
+
+x2x.Check if a Number is Prime?
+
+ans-
+
+val = int(input("Enter a number: "))
+
+if(val==0 or val ==1):
+    print("Not a prime number")
+else:
+    is_prime = True
+
+    for i in range(2,val):
+        if(val%i==0):
+            is_prime = False
+            break
+
+
+if is_prime:
+    print("It is a prime number")
+else:
+    print("It is not a prime number")
+
+
+Output
+
+Enter a number: 15
+It is not a prime number
+
+
+x3x.Write a program to fibonacci Series of first n numbers?
+
+ans-
+
+
+n = int(input("Enter the number of Fibonacci u want: "))
+
+a = 0
+b = 1
+
+if(n == 0):
+    print("Enter valid number")
+elif n == 1:
+    print(a)
+else:
+    print(a,b,end=" ")
+    for i in range(1,n-1):
+        c = a+b
+        a = b
+        b = c
+        print(c,end=" ")
+
+
+Output
+
+0 1 1 2 3 5 8 
+
+
+x4x.Write a program to get factorial of a number?
+
+ans-
+
+num = int(input("Enter the number you want factorial: "))
+fact = 1
+
+if num <= 0:
+    print("Enter valid input")
+else:
+    for i in range(1, num + 1):
+        fact = fact * i
+    print("Factorial of a number is:", fact)
+
+
+Output
+
+Enter the number you want factorial: 5
+Factorial of a number is: 120
+
+
+x5x.Write a program to Check palindrome?
+
+ans-
+
+word = input("Enter the word to check if it is a palindrome: ")
+
+# Convert input to lowercase to ignore case differences
+word_lower = word.lower()
+
+reverse_word = word_lower[::-1]
+
+if word_lower == reverse_word:
+    print(word, "is a palindrome")
+else:
+    print(word, "is not a palindrome")
+
+
+Output
+
+Enter the word to check if it is a palindrome: Dad
+Dad is a palindrome
+
+
+x6x.Write a program to count the number of digits and alphabets in a string?
+
+string = input("Enter the string: ")
+alp_count = 0
+dig_count = 0
+oth_count = 0
+
+for i in string:
+    if '0' <= i <= '9':
+        dig_count += 1
+    elif ('a' <= i <= 'z') or ('A' <= i <= 'Z'):
+        alp_count += 1
+    else:
+        oth_count+=1
+        
+
+print("Numbers are:", dig_count)
+print("Alphabets are:", alp_count)
+print("Other characters:", oth_count)
+
+
+Output
+
+Enter the string: Dhanush3232"{:
+Numbers are: 4
+Alphabets are: 7
+Other characters: 3
+
+
+x7x.Write a program to swap two numbers?
+
+ans-
+
+a = 1
+b = 2
+
+def swap(x,y):
+    return y,x   
+
+print("before swapping a is",a,"and b is",b)
+a,b = swap(a,b)
+print("After swapping a is",a,"and b is",b)
+
+output
+
+before swapping a is 1 and b is 2
+After swapping a is 2 and b is 1
+
+
+x8x.Write a program to check if the number is armstrong number?
+
+ans-
+
+n = input("Enter the number you want to check for armstrong: ")
+power = len(n)  # number of digits
+arm = 0
+
+for i in n:  # loop through each digit
+    val = int(i)
+    arm = arm + (val ** power)
+
+check = int(n)  # convert back to integer for final comparison
+
+if check == arm:
+    print("Yes, It is an armstrong number")
+else:
+    print("No, It is not an armstrong number")
+
+
+Output
+
+Enter the number you want to check for armstrong: 153
+Yes, It is an armstrong number
+
+x9x.Write a program to remove duplicates from list?
+
+ans-
+
+>> Using for loop
+
+original_list = [1, 2, 3, 2, 4, 1, 5]
+new_list = []
+
+for i in original_list:
+    if i in new_list:
+        continue
+    else:
+        new_list.append(i)
+
+print(new_list)
+
+Output
+
+[1, 2, 3, 4, 5]
+
+
+
+>> Direct method
+
+original_list = [1, 2, 3, 2, 4, 1, 5]
+
+new_list = list(set(original_list))
+print(new_list)
+
+Output
+
+[1, 2, 3, 4, 5]
+
+
+x10x.Write a program to print pyramid patters?
+
+ans-
+
+rows = int(input("Enter number of rows: "))
+
+for i in range(1, rows + 1):
+    spaces = rows - i
+    stars = 2 * i - 1
+    print(" " * spaces + "*" * stars)
+
+
+Output
+
+Enter number of rows: 10
+
+         *
+        ***
+       *****
+      *******
+     *********
+    ***********
+   *************
+  ***************
+ *****************
+*******************
+
+
+
+x11x.What are the differences between List, Tuple, Set, and Dictionary in Python? ( Built-in Data Structures in Python comparison) 
+
+ans- 
+
+#key say ordered and mutable together so u can remember, (couple - ordered, set - mutable).
+
+| Feature             | List                   | Tuple                  | Set                    | Dictionary               |
+|---------------------|------------------------|------------------------|------------------------|--------------------------|
+| Syntax              | [1, 2, 3]              | (1, 2, 3)              | {1, 2, 3}              | {'a': 1, 'b': 2}         |
+| Ordered & Mutable?  | Ordered                | Ordered                | Unordered              | Ordered(from Python 3.7+)|
+|                     | Mutable                | Immutable              | Mutable                | Mutable                  |
+| Duplicates?         | Allowed                | Allowed                | Not allowed            | Keys: No, Values: Yes    |
+| Methods             | append,pop (RIP SCARI) | count, index           | add, remove (CRAP UI)  | keys,values,items,update |
+| Empty syntax        | []                     | ()                     | set()                  | {}                       |
+
+
+Methods
+
+>> List - #key (RIP SCARI)
+remove(element)
+insert(index_value,element)
+pop(index_value)
+
+sort()
+count(element)
+apend()
+reverse()
+index(element) 
+
+>> Set - #key (CRAP UI) (Deleting functions more) - UI = You and I
+clear()
+remove()
+add()
+pop()
+union()
+intersection()
+
+>> Tuple
+index()
+count()
+
+>> Dictionary
+keys()
+values()
+items()
+update()
+
+
+
+x12x.What is Decorator? Explain it with example?
+
+ans-
+
+A decorator is a special function that adds extra features to another function — without changing its actual code.
+
+example:- (explain by own)
+
+class MathUtils:
+    @staticmethod
+    def add(a, b):
+        return a + b
+
+# Using the static method without creating an object
+result = MathUtils.add(5, 3)
+print(result)  # Output: 8
+
+
+x13x.Difference Between List Comprehension and Dict Comprehension?
+
+ans-
+
+List comprehension is used to create a list in a single line using square brackets.
+
+eg-
+
+squares = [x*x for x in range(3)]
+# Output: [0, 1, 4]
+
+
+Dict comprehension is used to create a dictionary in a single line using curly braces with key-value pairs.
+
+eg-
+
+square_dict = {x: x*x for x in range(3)}
+# Output: {0: 0, 1: 1, 2: 4}
+
+
+
+x14x.How is Memory Managed In Python? RAM G (Memory - RAM G) G - Gigabytes
+
+ans-
+
+Memory Managed In Python in the following ways:-
+
+Automatic Memory Allocation
+Reference Counting
+Garbage Collection
+Memory Pools
+
+>> Automatic Memory Management - 
+
+Python handles memory by itself.
+You don’t have to tell Python when to allocate or free memory.
+
+eg-
+
+# Create a list (Python automatically allocates memory)
+my_list = [1, 2, 3]
+
+# Use the list
+print(my_list)
+
+# Now delete the list variable
+del my_list
+
+# Python automatically frees the memory because no variables point to the list anymore
+
+
+>> Reference Counting -
+
+The number of variables pointing to the same memory address is called the reference count.
+When the reference count is 0, Python deletes the object and frees up memory.
+
+eg-
+
+a = 10   # reference count for 10 is 1
+b = a    # reference count for 10 is 2 because 10 is used by both a and b
+
+del a    # reference count for 10 is 1
+del b    # reference count for 10 is 0
+
+# Now that no variables reference 10, Python will free its memory
+
+
+
+>> Garbage collector -
+
+Sometimes, objects reference each other in a loop (circular references). 
+Even when you delete the variables, the objects stay in memory. 
+Python’s garbage collector periodically detects such unreachable objects and cleans them up automatically, or you can run it manually.
+
+eg-
+
+import gc
+
+class students():
+    def __init__(self,name):
+        self.name = name
+        self.friend_name = None
+
+a = students("Dhanush")       # Create student 'a' named Dhanush
+b = students("Abhishek")      # Create student 'b' named Abhishek
+
+a.friend_name = b             # a's friend is b
+b.friend_name = a             # b's friend is a
+
+print(a.friend_name.name)     # Prints the name of a's friend
+
+del a
+del b
+
+gc.collect()  # Force cleanup (if needed)
+
+>> Memory Pools -  (own) #Pool puts together
+
+For small integers (usually from -5 to 256), Python internally keeps a pool of these numbers.
+When you create 2 variables with value 10, Python just points to the existing object in the pool instead of creating a new one.
+This is an example of memory pool optimization.
+
+eg - 
+
+a = 10
+b = 10
+
+print(id(a))  # Memory address of a
+print(id(b))  # Memory address of b (same as a, Python reuses small int memory)
+
+
+Note :- 
+Normal - var1 = var2 (Reference counting), var1 = 300 and var2 = 300 (No reference counting)
+Memory Pool - var1 = var2 (Reference counting), var1 = 10 and var2 = 10(Also reference counting). (-5,256)
+
+x15x.Difference Between Generators and Iterators? With example? #key - what is it? How do u write it?
+
+ans-
+
++---------------+--------------------------------------------------------------+--------------------------------------------+
+| Aspect        | Iterator                                                     | Generator                                  |
++---------------+--------------------------------------------------------------+--------------------------------------------+
+| What is it?   | An object that implements __iter__() and __next__()          | A special type of iterator created         |
+|               | methods to iterate over data                                 | using a function with yield                |
++---------------+--------------------------------------------------------------+--------------------------------------------+
+| How created?  | A for loop create iterators automatically from the sequence  | By writing a function with one or more     |
+|               | like (list,tuple,etc) or we can create custom itr with class | yield statements                           |
++---------------+--------------------------------------------------------------+--------------------------------------------+
+| Memory usage  | Iterables like lists are stored in memory                    | Create iterable values on the fly, saving  |
+|               |                                                              | memory.                                    |
++---------------+--------------------------------------------------------------+--------------------------------------------+
+
+Iterator - An iterator is an object that has both __iter__() and __next__() methods,
+           where __iter__() returns the object itself to make it an iterator,
+           and __next__() defines how to generate and return the next value.
+
+
+eg - Iterator #here value is both iterable and iterator (When ever you create a iterator for object it will always be both iterator and iterable)
+
+class Value:
+    def __init__(self,start,end):
+        self.start = start
+        self.end = end
+    
+    def __iter__(self):   # __iter__() returns the iterator object (goes internal) - Called once in starting, and __next__() is called on that object to get the next item  
+        return self
+
+    def __next__(self):                 #Here u specify how "iterator" shuld move and also specify the values of "iterable".
+        if self.start <= self.end:
+            val  =  self.start
+            self.start+=1
+            return val
+        else:
+            raise StopIteration
+            
+value = Value(1,9)   
+
+for i in value:
+    print(i)
+
+# Create a Counter object to count from 1 to 3
+counter = Counter(1, 3)
+
+# Loop over the counter and print numbers
+for num in counter:
+    print(num)
+
+
+Note :- (IMP)
+
+__iter__() → tells Python who to ask for the next value.  #Makes the object itself an iterator.
+__next__() → actually gives that next value.              #Uses that iterator to generate and return the next value.
+
+
+eg - Generator # Is both iterable and an iterator
+
+def simple_gen():
+    yield 1
+    yield 2
+    yield 3
+
+# Using the generator
+for num in simple_gen():
+    print(num)
+
+
+x16x.What is 'init' keyword in python?
+
+ans- 
+
+A init is a special method in a class also called as constructor. 
+that is automatically called when a new object is created.
+It is used to initialize the attributes of the object.
+
+There are generally two types of constructors 
+1.Default Constructor
+2.Parameterized Constructor
+
+Prog:
+
+class Car:
+
+    #Parameterized Constructor
+
+    def __init__(self,Colour,Model):
+        self.colour = Colour
+        self.model = Model
+        print("Adding new data_1 to database")
+
+c1 = Car("Red","BMW")
+print(c1.colour)
+print(c1.model)
+        
+class subject:
+
+    #Default Constructor
+
+    def __init__(self):
+        self.name = "Dhanush"
+        self.age = "18"
+        print("Adding new data_2 to database")
+        
+
+s1 = subject()
+print(s1.name)
+print(s1.age)
+
+
+Output
+Adding new data to database
+Red
+BMW
+Dhanush
+18
+
+
+x17x.Difference Between Modules and Packages in Python? #key what is it and how to write?
+
+ans- 
+
++-------------------+------------------------------------------------------------------+-------------------------------------------------------------+
+| Feature           | Module                                                           | Package                                                     |
++-------------------+------------------------------------------------------------------+-------------------------------------------------------------+
+| Definition        | A module is a single Python file (.py) that contains code:       | A package is a collection (folder) of modules.It contains   |
+|                   | variables, functions, classes, or runnable code.                 | an __init__.py file to tell Python it's a package.          |
++-------------------+------------------------------------------------------------------+-------------------------------------------------------------+
+| Import Example    | import my_module                                                 | from my_package import my_module                            |
++-------------------+------------------------------------------------------------------+-------------------------------------------------------------+
+| Example Name      | math.py, random.py or custom_file.py                             | numpy, pandas (each contains multiple modules inside)       |
++-------------------+------------------------------------------------------------------+-------------------------------------------------------------+
+
+
+x18x.What is range in python?
+
+ans-
+
+range() is a built-in function in Python used to generate a sequence of numbers.
+It can take three arguments: start, stop, and step.
+
+eg-
+for i in range(2, 10, 2):
+    print(i)
+
+
+x19x.What are Generators. Explain it with example?
+
+ans - Same as 15th question.
+
+
+
+x20x.List the Mutable and Immutable data Types?
+
+ans-
+
+Mutable: list, dict, and set
+
+Immutable: int, str, float, and tuple
+
+
+
+x21x.What is Inheritance In Python?
+
+ans-
+
+Refer OOPS Inheritance question in other file.
+
+
+
+x22x.What is Ternary Operator in Python? Example?
+
+ans-
+
+Definition - 
+
+The ternary operator is a compact way to write an if-else statement in a single line.
+
+eg1-
+age = 18
+status = "Adult" if age >= 18 else "Minor"
+print(status)
+
+eg2 - 
+name = input("Enter your name : ")
+print("Hello how are you") if name == "Dhanush" else print("Get lost")
+
+
+
+x23x.Difference Between Local Variable and Global Variable in Python?
+
+ans-
+
+Local Variable:
+A local variable is defined inside a function and is accessible only within that function. It exists temporarily during the function’s execution and is destroyed once the function finishes running.
+
+Global Variable:
+A global variable is defined outside any function and can be accessed anywhere in the program. To modify a global variable inside a function, you need to declare it with the global keyword.
+
+eg-
+
+x = 10
+
+def local_function():
+    global x
+    a = x+5
+    x +=1
+    return a
+
+print(local_function())
+print(x)
+
+
+
+x24x.Difference Between Pickling and Unpickling? #key Picture(Traffic) - DL(Dump,Load)
+
+ans-
+
+Pickling - Pickling is the process of converting a Python object (like a list, dictionary, etc.) into a byte stream and saving it to a file.
+This saves the data exactly as it was during runtime. #When we say ‘as it was in runtime,’” it really just means the state of the object right before you pickle it.
+
+Unpickling - Unpickling is the process of converting the byte stream back into the original Python object.
+
+eg-
+
+import pickle
+
+# Data created at runtime from user input
+name = input("Enter your name: ")
+age = int(input("Enter your age: "))
+data = {'name': name, 'age': age}
+
+# Pickling (saving to file)
+with open('data.pkl', 'wb') as f:
+    pickle.dump(data, f)
+
+print("Data saved!")
+
+# Unpickling (loading from file)
+with open('data.pkl', 'rb') as f:
+    loaded_data = pickle.load(f)
+
+print("Loaded data:", loaded_data)
+
+Use case :-
+
+* Save data to a file** so it can be loaded and used later exactly as it was.
+* Transfer data over a network by sending it in a form that can be restored on the other side.
+
+
+
+x25x.What is PIP in python?
+
+ans-
+
+pip stands for "Pip Installs Packages."
+
+It is the package manager for Python.
+It allows you to install, uninstall, upgrade, and manage third-party Python libraries from the internet. (PyPI – Python Package Index).
+
+eg-
+pip install numpy               # Install a package
+pip uninstall numpy             # Uninstall a package
+pip install --upgrade numpy     # Upgrade the numpy package to the latest available version
+pip list                        # Show all installed packages
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

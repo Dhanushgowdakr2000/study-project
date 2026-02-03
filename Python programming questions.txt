@@ -1,0 +1,2106 @@
+INDEX
+
+1.Variables and data types - x1x 
+2.Variables and data types questions - x2x 
+3.Comments in python - x3x
+4.Inputs in python questions - x4x
+5.Operators in python questions - x5x
+6.Conditional statement questions - x6x
+7.Strings questions - x7x
+8.Indexing and slicing in strings questions - x8x
+9.String methods questions- x9x
+10.Nested conditional statemnets questions - x10x
+11.lists in python questions - x11x
+12.Tuples in python questions - x12x
+13.Dictionaries questions - x13x
+14.Dictionary methods - x14x
+15.Set in python questions - x15x
+16.While loops questions - x16x
+17.Break and continue questions - x17x
+18.For loops questions - x18x
+19.range() function questions - x19x
+20.Pass statements in python questions - x20x
+21.Functions questions - x21x
+22.Recursion questions = x22x
+23.File Input/Output questions - x23x
+24.OOPs - Basic Questions (Part-1) - x24x
+25.OOPS - Abstraction and Encapsulation questions - x25x
+26.OOPS - Basic Questions (Part-2) - x26x
+27.OOPS Inheritance and Polymorphism questions -x27x
+28.Operator overloading questions - x28x
+
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+How to read: Write down the questions, 
+             understand each one individually,                 key - Individually 
+             and then work on the topics you have understood.
+
+x1x.Variables and data types
+
+1.Key words in python?
+
+ans-
+
+Definition - Keywords are reserved words in Python that have special meaning.
+             You can't use them as names for variables or functions because Python uses them to define its rules.
+
+False      await      else       import     pass
+None       break      except     in         raise
+True       class      finally    is         return
+and        continue   for        lambda     try
+as         def        from       nonlocal   while
+assert     del        global     not        with
+async      elif       if         or         yield
+
+
+x2x. Variables and data types question
+
+1. What is a variable?
+ans- 
+Variable is the name given to a memory location in program.
+
+2. What are the rules for naming variable?
+ans-
+> Variable names consist of (a-z, A-Z, 0-9 and _) other than this nothing else.
+> Variable names are case sensitive.
+> Variable names cannot start with _ and numbers 
+> There should not be any spacing.
+
+3. basic program to print data type of variables.
+ans-
+prog:
+
+name = "Dhanush"
+age = 25
+print(type(name))
+print(type(age))
+
+Output
+<class 'str'>
+<class 'int'>
+
+
+4. data type definition and types?
+ans-
+A data type is used to specify the type of value that a variable can store in the computer’s memory.
+there are many types as follows'
+
+>Integers
+>Strings
+>Boolean - True or False (first letter capital)
+>Float
+>None
+
+5. program to print sum of two numbers.
+ans-
+prog:
+
+a = 1
+b = 2
+sum = a+b
+print(sum)
+
+Output
+3
+
+6. What will be the output of the expression when number and string is multiplied?
+ans-
+prog:
+
+a = 3
+b = "2"
+c = "@"
+sum = b+c
+print(sum*a)
+
+Output
+2@2@2@
+
+7.Based on expression what will be the output of below program be?
+ans-
+
+prog:
+
+// is called floor division
+
+a =  15
+b =  2
+sum = a//b
+print(sum)
+
+Note: Floor division (//) is used when you don't want decimals,
+      Floor division (//) gives the lower number, not the closest one.
+
+
+8.Based on expression what will be the output of below program be?
+ans-
+
+prog:
+
+% is a modulus operator, which is used to provide reminder.
+
+a = 15
+b = 2
+ans = a%b
+print(ans)
+
+Output
+1
+
+Note: Rule - The result of mod (%) always should have the same sign as the denominator.
+
+
+x3x. Comments in python
+
+1. Single line comments #hello
+2. Multiple line comments
+"""edwed
+edwedwe"""
+
+x4x.Inputs in python questions
+
+1. What is input() in python?
+ans-
+The input() function in Python takes input from a user and returns it as a string by default.
+
+2. Write a program to take inputs from the user about there name,age and height and display it
+ans-
+prog:
+
+name = input("Enter your name: ")
+age  = int(input("Enter your age: "))
+height = float(input("Enter your height in feet: "))
+print("Dear",name,"of the",age,"has an height of",height)
+
+Output
+Dear Dhanush of the 25 has an height of 5.11
+
+
+x5x.Operators in python questions(Part-1)
+
+Note - 
+
+>>>>> AND Operator (and):
+The and operator returns True if both operands are True, otherwise it returns False.
+A	B	A and B
+True	True	True
+True	False	False
+False	True	False
+False	False	False
+
+>>>>> OR Operator (or):
+The or operator returns True if at least one of the operands is True. It only returns False if both operands are False.
+A	B	A or B
+True	True	True
+True	False	True
+False	True	True
+False	False	False
+
+>>>>> NOT Operator (not):
+The not operator inverts the truth value. It returns True if the operand is False and False if the operand is True.
+A	not A
+True	False
+False	True
+
+1.What are the various types of operators in python?
+
+ans-
+
+> Arithmetic Operators
+> Assignment Operators
+> Comparison (Relational) Operators
+> Logical Operators
+> Bitwise Operators
+> Membership Operators
+> Identity Operators
+> Unary Operators (technically included in others, but worth mentioning)
+> Ternary (Conditional) Operator
+
+
+2. Precedence (Top being most and bottom being least) Key - (If you "Compare" - "Logic" last)
+
+ans-
+
+Definition - One’s and two’s complement are two separate methods used by systems to store negative numbers in binary
+
+Note:- (you cannot directly calculate the decimal value from a negative number in one’s or two’s complement)
+
+one’s Complement:
+
+Flip all bits (change every 0 to 1 and every 1 to 0).
+In one’s complement notation, this bitwise inverse is used to represent the number with its sign flipped (positive becomes negative, negative becomes positive).
+No addition is involved.
+
+Two’s Complement: ~x
+
+Flip all bits.
+Then add 1 to the flipped bits.
+In two’s complement notation, this operation is used to represent the number with its sign flipped.
+
+Operators	Meaning
+
+()	        Parentheses
+
+**	        Exponent
+
++x, -x, ~x	Unary plus, Unary minus, Bitwise NOT -> ~x = -(x + 1)
+
+*, /, //, %	Multiplication, Division, Floor division, Modulus
++, -	        Addition, Subtraction
+
+<<, >>	        Bitwise shift operators
+&	        Bitwise AND
+^	        Bitwise XOR (Bitwise XOR: when two bits are the same, the result is 0; when the bits are different, the result is 1)
+|	        Bitwise OR
+
+==, !=, >, >=, <, <=, is, is not, in, not in Comparisons, Identity, Membership operators
+
+not	        Logical NOT
+and	        Logical AND
+or	        Logical OR
+
+
+3.Basic program for Bitwise operators tell the outputs of expression?
+ans-
+prog
+
+# Define two integers
+a = 10        # Binary: 1010
+b = 4         # Binary: 0100
+
+print("a =", a)
+print("b =", b)
+
+# Bitwise AND
+print("a & b =", a & b)   
+
+# Bitwise OR
+print("a | b =", a | b)   
+
+# Bitwise XOR
+print("a ^ b =", a ^ b)   
+
+# Bitwise NOT
+print("~a =", ~a)    #do two's compliment and change sign
+
+# Left Shift
+print("a << 1 =", a << 1) #add 0 to right and move bits to left
+
+# Right Shift
+print("a >> 1 =", a >> 1) #add 0 to left and move bits to right
+
+
+Output
+a = 10
+b = 4
+a & b = 0
+a | b = 14
+a ^ b = 14
+~a = -11
+a << 1 = 20
+a >> 1 = 5
+
+
+4.Basic program for logical operators?
+ans-
+prog
+
+# Defining some boolean variables
+x = True
+y = False
+
+# Logical AND
+print("x and y =", x and y)  # Returns True if both x and y are True, else False
+
+# Logical OR
+print("x or y =", x or y)    # Returns True if either x or y is True, else False
+
+# Logical NOT
+print("not x =", not x)      # Returns the opposite of x
+
+# Combining logical operators
+a = 5
+b = 10
+c = 15
+
+# Using logical operators with conditions
+print("a < b and b < c =", a < b and b < c)  # True because both conditions are True
+print("a > b or b < c =", a > b or b < c)    # True because one condition is True
+print("not (a > b) =", not (a > b))  
+
+
+5. Give an example and syntax for ternary operator in python?
+ans-
+A ternary operator is used to write a conditional statement or expression in a single line.
+Syntax -> result = true_value if condition else false_value 
+
+prog:
+print("You are old") if(age >=18) else print("you are young")
+
+
+
+x6x. Conditional statement
+
+1.What are conditional statement?
+ans-
+Conditional statements in Python are used to execute certain blocks of code based on specific conditions.
+(Note:- Python is an indentation language)
+
+2.Write a program to take age from user and print if they are eligible or not?
+ans-
+prog:
+
+name = input("Enter your name: ")
+age  = int(input("Enter your age: "))
+
+if(age>18):
+    print(name,"your are allowed to vote")
+elif(age==18):
+    print(name,"you are eligible for your first vote")
+else:
+    print(name,"sorry! you are not eligible to vote")
+
+Output
+
+Enter your name: Dhanush
+Enter your age: 17
+Dhanush sorry! you are not eligible to vote
+
+
+3.write a program to classify students class based on marks?
+ans-
+prog:
+
+marks = int(input("Enter your marks: "))
+
+if(marks>=90):
+    print("Congrats!! you have got distinction")
+elif(marks<90) and (marks>=75):
+    print("Congrats!! you have got first class")
+elif(marks<75) and (marks>=35):
+    print("Congrats!! you have got second class")
+else:
+    print("sorry! you have failed")
+
+Output
+Enter your marks: 35
+Congrats!! you have got second class   
+
+
+
+x7x.Strings
+
+1.What is a string?
+ans-
+A string in Python represents a sequence of characters. These characters can be letters, numbers, symbols, or spaces.
+
+2.Write a program to print string in a new line?
+ans-
+prog:
+
+print("Hello my name is Dhanush\n welcome to my class")
+
+Output
+Hello my name is Dhanush
+welcome to my class
+
+3.Write an example program for string concatenation
+ans-
+prog:
+
+str1 = input("Enter first word : ")
+str2 = input("Enter second word : ")
+result = str1+str2
+print("After string concatenation:",result)
+
+4.Write a program to get the length of a string
+ans-
+prog:
+
+#len() counts blank space also
+string = ("Enter input")
+result = len(string)
+print(result)
+
+output
+11
+
+
+x8x.Indexing and slicing in strings questions
+
+1.what is indexing in string? give example prog?
+ans-
+Indexing is used to access a single element in a string, list, tuple, or other ordered data structures using its index value.
+
+prog:
+string = ("Dhanush Gowda");
+store =  string[3]
+print(store)
+
+2.What is slicing explain with an example in string?
+ans-
+Slicing is a method in Python that allows you to extract a specific range of elements from a sequence (like a list, string, or tuple) by specifying index positions.
+
+prog:
+#string does not take last index value(element) if specified
+#also there is -ve indexing where count starts from  so on..-5 <- -1
+
+string = ("Dhanush Gowda") 
+print(string[0:3])  #"Dha"
+print(string[1:8])  #"hanush "
+print(string[1:])   #"hanush Gowda"
+print(string[1:len(string)]) #"hanush Gowda"
+print(string[:len(string)]) #"Dhanush Gowda"
+print(string[-13:-1]) #"Dhanush Gowd"
+print(string[-13:0]) #Zero also refers to D so u cannot use it.
+
+
+x9x.String methods questions    #String is ordered and immutable(Once you tie string to paper can't change)
+
+1.Explain count(),replace() and find() and also example program? #string>>rope climbing - CRF army 
+ans-
+count() - function is used to count the number of occurrence of a word or and alphabet in string.
+replace() - function is used to replace old value with new value in a string.
+find() - function is used to find the first index value of first occurrence of the string mentioned.
+split() - The split() method in Python is a built-in string function used to divide a string into a list of substrings.
+
+prog:
+string = "Iam learning python"
+print(string.count("python")) #1
+print(string.replace("python","java script")) #Iam learning java script
+print(string.find("learning")) #4
+print(string.split()) #takes empty space as default separator #output - ['Iam', 'learning', 'python']
+
+x10x. Nested conditional statements questions
+
+1. What are nested conditional statements? Explain with an example program?
+
+ans- nested conditional statement is a conditional statement placed inside another conditional statement.
+
+prog:
+
+age = int(input("Enter age of the driver: "))
+
+if(age>=18):
+    if(age>=80):
+        print("cannot drive")
+    else:
+        print("Can drive")
+else:
+    print("cannot drive")
+
+
+x11x. lists in python questions 
+
+1.what are lists explain also an example program for mutable?
+ans-
+
+A list is a built‑in data structure in Python, 
+which is ordered and mutable in the sense it can be accessed with the help of index values and also changed or altered. 
+Lists are defined by enclosing comma-separated values within square brackets [].
+  
+prog:
+#lists are mutable unlike strings
+
+list1 = ["Dhanush",18,"software engineer",5.11]
+print(list1)
+list1[0]="Abhishek"
+print(list1)
+
+output
+['Dhanush', 18, 'software engineer', 5.11]
+['Abhishek', 18, 'software engineer', 5.11]
+
+
+2.Explain list slicing in python with example?
+ans-
+prog:
+
+#lists are mutable unlike strings
+
+list1 = ["Dhanush",18,"software engineer",5.11]
+print(list1[0:])   #["Dhanush",18,"software engineer",5.11]
+print(list1[0:len(list1)]) #["Dhanush",18,"software engineer",5.11]
+print(list1[:len(list1)]) #["Dhanush",18,"software engineer",5.11]
+print(list1[1:3]) #[18,"software engineer"] 
+
+
+3.Explain some of the important list methods with examples? #key RIP SCARI (When wife gives list of items scared)-(Most of the functions are sorting related only)
+ans-
+
+append(), sort(), reverse(), insert(index_value,element), index(element), count(element), >>delete methods remove(element) and pop(index_value)
+
+prog:
+#list methods
+
+list1 = [18,5.11,22,33,1,2,0]
+
+list1.sort()
+print(list1)
+
+list1.reverse()
+print(list1)
+
+list1.append("dhanush")
+print(list1)
+
+list1.insert(6,'Abhishek')
+print(list1)
+
+
+list1 = [18,5.11,22,33,1,2,0]
+
+list1.remove(2) #used to remove first occurrence of that element
+print(list1)
+
+list1.pop(1)  #used to remove element present in that index value
+print(list1)
+
+
+Output:
+[0, 1, 2, 5.11, 18, 22, 33]
+[33, 22, 18, 5.11, 2, 1, 0]
+[33, 22, 18, 5.11, 2, 1, 0, 'dhanush']
+[33, 22, 18, 5.11, 2, 1, 'Abhishek', 0, 'dhanush']
+[18, 5.11, 22, 33, 1, 0]
+[18, 22, 33, 1, 0]
+
+
+4.Take inputs from user about there 3 fav movies and add it to an already existing empty list?
+ans-
+
+prog:
+
+list = []
+i = 1
+
+while (i<=3):
+    movie = input("Enter your movie name: ")
+    list.append(movie)
+    i+=1
+
+print(list)
+
+5. Write a program to check whether the list is a palindrome or not?
+
+ans-
+prog:
+original_list=[1,2,4,2,1]
+
+reversed_list = original_list.copy()
+reversed_list.reverse() 
+
+if(original_list==reversed_list):
+    print("The list is a palindrome")
+else:
+    print("The list is not a palindrome")
+
+
+x12x.Tuples in python questions
+
+1.what are tuples? explain with examples? Key - (Couple - I see)
+ans-
+
+A tuple is a built‑in data structure in Python, 
+which is ordered and immutable in the sense it can be accessed with the help of index values and cannot be altered. 
+tuples are defined by enclosing comma-separated values within round brackets or parentheses ().
+
+index() and count()
+
+prog:
+
+tuple = ("c","d","a","a","b","b","a")
+
+count = tuple.count("a")
+print(count)
+
+index = tuple.index("b")
+print(index)
+
+Output:
+3
+4
+
+x13x.Dictionaries questions
+
+1.what are dictionaries? write a program to print single value of a dictionary, add new value to existing key and also add new key-value pair to dictionary in a single program?
+ans-
+
+A dictionary in Python is a built-in data structure.
+It is both ordered and mutable.
+It stores values in the form of key-value pairs. Each key must be unique and is used to access its corresponding value.
+A dictionary is created by adding key-value pairs, separated by commas, within curly brackets {}.
+
+prog:
+
+dict = {
+    "key_1" : "Dhanush",
+    "Key_2" : "Bangalore",
+    "Key_3" : "25",
+    "Key_4" : ["Prasant","Alten","Software Engineer"]    
+}
+
+dict["key_1"] = "Abhishek"
+dict["Key_5"] = "Naveen"
+
+print(dict["Key_3"])    #Since there is no index value you use key names to access its values
+print(dict)
+
+Output
+25
+{'key_1': 'Abhishek', 'Key_2': 'Bangalore', 'Key_3': '25', 'Key_4': ['Prasant', 'Alten', 'Software Engineer'], 'Key_5': 'Naveen'}
+
+
+2.Write a program for nested dictionary also print just the value of a single key present in another dictionary?
+ans-
+
+#keys must be immutable, So you can use only tuple.
+
+prog:
+dict_1 = { 
+    "name" : "Dhanush",
+    "Designation" : "Engineer",
+    "Friends" : {
+        "friend_1" : "Abhishek",
+        "friend_2" : "Prasant",
+        "friend_3" : "Shreyas",
+        "friend_4" : "Christopher"
+    }
+}
+
+print(dict_1)
+print(dict_1["Friends"])
+print(dict_1["Friends"]["friend_1"])
+
+Output
+{'name': 'Dhanush', 'Designation': 'Engineer', 'Friends': {'friend_1': 'Abhishek', 'friend_2': 'Prasant', 'friend_3': 'Shreyas', 'friend_4': 'Christopher'}}
+{'friend_1': 'Abhishek', 'friend_2': 'Prasant', 'friend_3': 'Shreyas', 'friend_4': 'Christopher'}
+Abhishek
+
+
+3.Write a program to take inputs about students marks. Start with empty dictionary and add one by one. Use subject as key and marks as value?
+ans-
+
+prog:
+details = {}
+
+x = int(input("Enter your marks in maths: "))
+details.update({"Maths" : x})
+y = int(input("Enter your marks in biology: "))
+details.update({"Biology" : y})
+z = int(input("Enter your marks in history: "))
+details.update({"History" : z})
+
+print(details)
+
+Output
+
+Enter your marks in maths: 90
+Enter your marks in biology: 89
+Enter your marks in history: 77
+
+x14x.Dictionary methods
+
+1.Write a program to get all the keys from a dictionary and show it in the form of list?
+ans-
+
+prog:
+
+dict_1 = {                      #have used type casting to convert dictionary values to list
+    "name" : "Dhanush",
+    "Designation" : "Engineer",
+    "Friends" : "Abhishek",
+    "age" : 25
+}
+
+
+print(list(dict_1.keys()))
+
+Output:
+['name', 'Designation', 'Friends', 'age']
+
+
+2.Write a program and show the various dictionary methods?
+
+ans-
+
+keys()
+values()
+items() 
+update()
+
+prog:
+
+dict_1 = { 
+    "name" : "Dhanush",
+    "Designation" : "Engineer",
+    "Friends" : "Abhishek",
+    "age" : 25
+}
+
+
+print(dict_1.keys())
+print(dict_1.values())
+print(dict_1.items())
+dict_1.update({"location":"bangalore"})
+print(dict_1)
+
+
+Output
+dict_keys(['name', 'Designation', 'Friends', 'age'])
+dict_values(['Dhanush', 'Engineer', 'Abhishek', 25])
+dict_items([('name', 'Dhanush'), ('Designation', 'Engineer'), ('Friends', 'Abhishek'), ('age', 25)])
+{'name': 'Dhanush', 'Designation': 'Engineer', 'Friends': 'Abhishek', 'age': 25, 'location': 'bangalore'}
+
+3.What does the items() method used for?
+ans-
+
+.items() is a dictionary method that returns key-value pairs in the form of tuples within a dynamic view object.
+eg - dict_items()
+
+x15x.Set in python questions
+
+1.what is a set explain with an example? Also name some of the methods? #key - All set but changed(mutable) also #key - CRAP UI (All set - crap you and I).
+ans-
+
+A set is a built-in data structure in Python.
+which is mutable and unordered. It cannot be accessed using index values, but it can be altered.
+Sets are defined by enclosing comma-separated values within curly brackets {}. 
+A set cannot contain duplicate values.
+
+Some of the methods are clear(),remove(),add(), pop(), union() and intersection()
+
+prog:
+set = { 1,2,3,"word"}
+set.clear()
+print(set)
+
+set = { 1,2,3,"word"}
+set.remove("word")
+print(set)
+
+set = { 1,2,3,"word"}
+set.pop()
+print(set)
+
+set = { 1,2,3,"word"}
+set.add("Dhanush")
+print(set)
+
+Output
+
+set()
+{1, 2, 3}
+{2, 3, 'word'}
+{1, 2, 3, 'Dhanush', 'word'}
+
+
+prog:
+
+set_1 = { 1,2,3,4}
+set_2 = {1,2,5,6}
+ans = set_1.union(set_2)
+print(ans)
+
+ans = set_1.intersection(set_2)
+print(ans)
+
+Output
+
+{1, 2, 3, 4, 5, 6}
+{1, 2}
+
+2.How to create an empty set?
+ans-
+
+# Original values of the set remains unchanged 
+
+prog:
+set = set()
+print(type(set))
+
+
+Output
+<class 'set'>
+
+
+x16x.While loops questions 
+
+1.What are loops? Explain with an example?
+ans-
+In Python, loops are used to execute a block of code repeatedly as long as a certain condition is met or over a sequence of items.
+
+prog:
+
+num = 1 
+
+while(num<=10):
+    print(num)
+    num+=1
+
+2.Write a python program to print the elements of a list using while loop?
+
+ans-
+
+prog:
+
+heroes = ["Iron man","Thor", "Superman", "Batman"]
+index = 0
+while(index < len(heroes)):
+    print(heroes[index])
+    index+=1
+
+Output
+
+Iron man
+Thor
+Superman
+Batman
+
+
+3.Search for a number n in tuple using while loop?
+ans=
+
+prog:
+
+n = int(input("Enter the number you want to: "))
+tuple = (1,2,3,4,5,6,6)
+i = 0
+
+while(i<len(tuple)):
+    if n == tuple[i]:
+        print("The number",tuple[i],"is found at index",i)
+        i+=1
+    else:
+        print("The number",n,"is not found at index",i)
+        i+=1
+
+Output:-
+
+Enter the number you want to: 4
+The number 4 is not found at index 0
+The number 4 is not found at index 1
+The number 4 is not found at index 2
+The number 4 is found at index 3
+The number 4 is not found at index 4
+The number 4 is not found at index 5
+The number 4 is not found at index 6
+
+
+4.Write a program to print the sum of first n natural number's using while loop and factorial?
+ans-
+
+prog:
+
+n = int(input("Enter the the value: "))
+
+i=1
+x=0
+while(i<=n):
+    x+=i
+    i+=1
+
+print("The sum of n natural numbers is: ",x)
+
+
+n = int(input("Enter the the value: "))  #key try to use new variable to caculate result as both limit and index value should not be changes
+x=1
+i=1
+
+while(i<=n):
+  x=x*i
+  i+=1
+
+print("The factorial of the entered number is: ",x)
+
+Output
+
+Enter the the value: 10
+The sum of n natural numbers is:  55
+Enter the the value: 9
+The factorial of the entered number is:  362880
+
+x17x.Break and continue questions
+
+1.what is break statement?
+ans-
+
+The break statement is used to stop the current loop entirely and move the control outside the loop.
+
+prog:
+
+num = 0
+
+while(num<=10):
+    num+=1
+    if(num==5):
+        break
+    print(num)
+
+Output:
+1
+2
+3
+4
+
+
+2.what is continue statement?
+ans-
+
+The continue statement is used to skip the current iteration and move the control to the next iteration within the same loop.
+
+prog:
+
+num = 0
+
+while(num<=10):
+    num+=1
+    if(num==5):
+        continue
+    print(num)
+
+Output
+
+1
+2
+3
+4
+6
+7
+8
+9
+10
+11 
+
+3.Write a program to print only the even number from 1 to 50 using continue?
+ans-
+prog:
+
+index = 0
+
+while(index<=50):
+    index+=1
+    if(index%2!=0):
+        continue
+    print(index,"is an even number")
+
+output
+2 is an even number
+4 is an even number
+6 is an even number
+8 is an even number
+10 is an even number
+12 is an even number
+14 is an even number
+16 is an even number
+18 is an even number
+20 is an even number
+22 is an even number
+24 is an even number
+26 is an even number
+28 is an even number
+30 is an even number
+32 is an even number
+34 is an even number
+36 is an even number
+.
+.
+.
+50 is an even number
+
+x18x.For loops questions?
+
+1.Print the elements of a list using for loop?
+ans-
+
+prog:
+my_list = [1,2,3,4,5,6,"Dhanush"]
+
+for val in my_list:
+    print(val)
+
+    
+output
+
+1
+2
+3
+4
+5
+6
+Dhanush
+
+
+2.Search for the number x in the tuple using for loop?
+ans-
+
+prog:
+
+my_tuple = (1,2,3,4,5,60)
+x = int(input("Enter the number you wanr to find: "))
+
+for val in my_tuple:
+    if(val==x):
+        print(val," is present in the tuple")
+        break
+    print("finding..")
+
+
+Output
+
+Enter the number you wanr to find: 4
+finding..
+finding..
+finding..
+4  is present in the tuple
+
+3.Find the factorial of a number using for loop?
+ans-
+
+n = int(input("Enter tha number: "))   #key try to use new variable to caculate result as both limit and index value should not be changes
+result = 1
+
+for fact in range(n,0,-1):
+    result = result * fact
+
+print("Factorial of number is: ",result)
+
+Output
+
+Enter tha number: 5
+Factorial of number is:  120
+
+
+
+x19x.range() function questions
+
+1.What is range function? Explain with an example?
+ans-
+The range() function is use to generate a sequence of numbers, starting from 0 by default, incrementing by 1 by default and stops before a specified number commonly used in loops like for loops.
+Syntax:- range(start, stop, step)
+ 
+prog:
+
+for i in range(10):
+    print(i)
+
+Output
+
+0
+.
+.
+9
+
+prog:
+
+for i in range(1,10,2):
+    print(i)
+
+Output
+
+1
+3
+5
+7
+9
+
+
+2.Write a program to get the multiple of a number using range function?
+ans-
+prog:
+
+x=int(input("Enter the number to get its multiple's: "))
+for val in range(1,11):
+    print(val*x)
+
+Output
+
+Enter the number to get its multiple's: 7
+7
+14
+21
+28
+35
+42
+49
+56
+63
+70
+
+
+3.Using range function print numbers starting from 100 to 1 in reverse?
+ans-
+
+prog:
+for i in range(100,0,-1):
+    print(i)
+
+
+
+x20x.Pass statements in python questions
+
+1.What is pass statement? Explain with an example?
+ans-
+The pass statement is used as a placeholder for future code. When the pass statement is executed, 
+nothing happens, but you avoid getting an error when empty code is not allowed.
+
+prog:
+
+for i in range(100):
+    pass
+
+print("Hello")
+
+
+x21x.Functions questions
+
+1.What are functions? Write the syntax of a function also a program example?
+ans-
+A function is a block of code that performs a specific task and can be reused whenever needed.
+
+Syntax:-
+
+def function_name(parameter_1,parameter_1):
+    #code
+    return val
+
+
+ function_name(argument_1,argument_2)
+
+Prog:
+
+def sum(a,b):
+    result = a+b
+    return result
+
+x = int(input("Enter number 1: "))
+y = int(input("Enter number 2: "))
+print(sum(x,y))
+
+Output
+
+Enter number 1: 5
+Enter number 2: 4
+9
+
+
+2.Write a function to print the length of the list (list is the parameter)?
+ans-
+
+prog:
+
+list = [1,2,3,4,"Dhanush"]
+
+def cal_length(x):
+    ans = len(x)
+    return ans
+
+print(cal_length(list))
+
+
+Output
+
+5
+
+
+3.Write a function to print the elements of the list in a single line (list is the parameter)?
+
+ans-
+
+prog:
+
+list = [1,2,3,4,"Dhanush"]
+
+def print_list(x):
+    for i in list:
+        print(i,end=" ")
+        
+
+print_list(list) 
+
+
+Output
+
+1 2 3 4 Dhanush 
+
+4.write a function to find the factorial of a number (n is the paramerer)?
+ans-
+
+prog:
+
+def fact_func(n):
+    fact = 1
+    for i in range(n,0,-1):
+        fact = fact * i
+
+    return  fact
+
+x = int(input("Enter a number to calculate factorial: "))
+print("Factorial of a number is :",fact_func(x)) 
+
+
+Output:
+
+Enter a number to calculate factorial: 10
+Factorial of a number is : 3628800
+
+
+x22x.Recursion questions
+
+1.What are recursive functions explain with an example? Write a program to find the factorial of a number? 
+#key remember stack position, first set stack top condition, then bottom, then move from down to up, up to down. (imagine)
+
+ans-
+
+A recursive function is a function that calls itself until a base condition is met.
+A recursive function will have a base condition where the execution of the function ends and if recursion calculates a value, each call must return a value.
+First the return value of base condition will be executed which is on the top of call stack.  
+
+prog:
+x=int(input("Enter a number: "))
+def fact_function(n):
+    if(n==0):
+        return 1    #returns value only one time (first)
+    else:
+        return fact_function(n-1) * n   #returns all the values for how much ever number of times function is called
+    
+result=(fact_function(x))
+print(result)
+
+Output
+Enter a number: 5
+120
+
+
+Diagram:
+|----------------------|
+| fact_function(1)     | ← Top of stack (last called, base case)
+|----------------------|
+| fact_function(2)     |
+|----------------------|
+| fact_function(3)     |
+|----------------------|
+| fact_function(4)     | ← Bottom of stack (first call)
+|----------------------|
+
+
+
+(Note:- when ever they ask you for recursive functions with return value remember three pointes
+1.First specify (If condition)base condition which will be executed first. - Just print or return
+2.Then write the else condition where there is function call - Just print or return
+
+
+2.Write recussive function to get the factorial of a number as a return value?
+ans-
+
+prog:
+
+def rec_func(x):
+    if(x==1):
+        return 1
+    else:
+        return rec_func(x-1) * x
+    
+result = rec_func(10)
+print(result)
+
+Output
+
+3628800
+
+3.Write recussive function to get the sum of first n natural numbers?
+
+ans-
+
+prog:
+
+n = int(input("Enter the number you want to calculate sum: "))
+
+def sum_func(n):
+    if(n==1):
+        return 1
+    else:
+        return sum_func(n-1) * n
+    
+
+result = sum_func(n)
+print(result)
+
+
+output
+
+3628800
+
+
+4.Write a recursive function to print the elements of a list ( take index value and list as parameters)
+
+ans-
+
+prog:
+
+list = [1,2,3,4,"Dhanush","Software Engineer"]
+
+def list_func(l,idx):
+    if(idx==len(l)):
+        print("Done!")
+        return
+    else:
+        print(l[idx])
+        list_func(l,idx+1)
+
+list_func(list,0)
+
+Output
+
+1
+2
+3
+4
+Dhanush
+Software Engineer
+Done!
+ 
+
+
+x23x.File Input/Output questions
+
+1.What is file I/O? With Example? key - (See in the perspective of program)
+
+ans-
+
+File I/O refers to the process of interacting with files stored on a computer. It involves two main operations:
+
+Input
+Reading data from a file into a program.
+Output
+Writing data from a program into a file.
+
+
+Some of the important file I/O Operations:
+
+Note:- (For understanding don't memorise)
+
+Text Files: .txt, .csv, .html, .json, .xml
+Binary Files: .jpg, .png, .mp3, .exe, .zip
+
+
+open("file_name","mode and file type")  #mode will be .txt by default
+read()
+readline()
+write("Content")
+close()   
+
+
+2.Explain different modes in open file? Along with examples?
+ans-
+
+prog: 
+
+#key (open, operation)
+#eg - mode opens the file to write, Creates new one if file is not present (open) and it overwrites the content of the file(operation).
+
+r  : mode opens the file to read and file must exist.
+w  : mode opens the file to write, Creates new one if file is not present and it overwrites the content of the file. (Truncate)
+a  : mode opens the file to append, Creates a new file if file is not present and writes at the end of the file.
+r+ : mode opens the file to read and write, file must exit and will overwrite without deleting the entire content of file. #file pointer is placed at the beginning.
+w+ : mode opens the file to write and read, creates a new file if it does not exist and will overwrite the entire content of the file. (Truncate) #file pointer is placed at the beginning.
+a+ : mode opens the file to append and read, creates new file if it does not exist and writes at the end of the file.  #file pointer is placed at the end.
+
+Prog:
+
+(Note:- when you write code with syntax(with open() as file_name) file closes automatically and not mandatory to use close())
+#Assume content inside my file is Hello
+
+with open("my_file.txt","r") as f:
+    data = f.read()
+    print(data)
+
+#Here the output will be :- Hello
+
+with open("my_file.txt","w") as f:
+    f.write("Gowda")
+
+#Here the content of the file will be :- Gowda
+
+with open("my_file.txt","w+") as f:
+    f.write("Software Engineer")
+    data = f.read()
+    print(data)
+
+#Here the Content of the file due to write() will be : Software Engineer
+#Here the output will be :- 
+
+with open("my_file.txt","r+") as f:
+    f.write("Hard")
+    data = f.read()
+    print(data)
+
+#Here the Content of the file due to write() will be : Hardware Engineer
+#Here the output will be :- ware Engineer
+
+with open("my_file.txt","a+") as f:
+    f.write(" @Alten")
+    data = f.read()
+    print(data)  
+
+#Here the Content of the file due to write() will be :- Hardware Engineer @Alten
+#Here the output will be :-
+
+
+f = open("my_file.txt","r")
+read = f.read()
+print(read)
+f.close()
+
+#Output of this code will be Hardware Engineers @Alten
+
+
+3.Explain deleting a file with prog example?
+
+ans-
+
+To delete a file we have to import os which is a pre installed python module.
+
+Syntax:-
+
+import os
+os.remove("file_name")
+
+
+4.Create a new file named practice.txt and add the following content "I love programming in Java"?
+  Next replace all occurrence of Java with Python in the above file?
+  Check if string "Python" exists in the file or not?
+
+ans-
+
+#Have to do separately take w and r not r+ or w+ because f ile pointer position changes as we read or write data to the file.
+
+with open("practice.txt","w") as f:
+    f.write("I love programming in Java")
+    
+with open("practice.txt","r") as f:
+    data = f.read()
+    new_data = data.replace("Java","Python")
+
+with open("practice.txt","w") as f:
+    f.write(new_data)
+    print(new_data)
+
+with open("practice.txt", "r") as f:
+    new_data_2 = f.read()
+    if new_data_2.find("Python") == -1:
+        print("Not found")
+    else:
+        print("Found")
+
+
+
+5.Find in which line of the file does the word Python occur first and print "Not Found" if word not found?
+
+ans-
+
+prog:
+
+with open("practice.txt","r") as f:
+    count =1 
+    while True:
+        data = f.readline()
+        if "Python" in data:
+            print("Fount in line ",count)
+            count = count+1
+        elif "" == data:
+            print("Not Found")
+            break
+        else:
+            count = count+1
+
+
+
+6.From a file containing numbers separated by comma, print the count of even numbers?
+
+
+ans-
+
+with open("practice.txt","r") as f:
+    data  = f.read()
+    data_list = data.split(",")
+    count=0
+    for i in data_list:
+        if((int(i) % 2)==0):
+            count=count+1
+
+    print("The number of even characters in the file is :",count)    
+
+Output
+
+The number of even characters in the file is : 6
+
+
+
+x24x.OOPs - Basic Questions (Part-1) (Note:- Theory also focus more)
+
+
+Note:- (very imp)
+
+self. must be used only for accessing or creating:
+
+Object (instance) attributes
+Class attributes (accessed via instance)
+
+
+1.What are classes and objects explain with example?
+
+ans-
+
+Class - A class is a blueprint for creating objects. It defines a set of attributes and methods that the created objects will have.
+Object - An object is an instance of a class. It contains real values for the attributes and can use the methods defined in the class.
+
+prog:
+
+class Car():
+    colour = "Red"
+    model = "BMW"
+    space = "4 seats"
+
+my_car = Car()
+print(my_car.colour)
+print(my_car.model)
+print(my_car.space)
+
+
+
+2.What is a constructor in python explain with example?
+
+ans-
+
+A constructor is a special function in a class that is automatically called when a new object is created.
+In Python, the constructor is the __init__ method, and it is used to initialize the attributes of the object.
+There are generally three types of constructors 
+
+1.Default Constructor
+2.Non-parameterized (User-defined) Constructor
+3.Parameterized Constructor
+
+Prog:
+
+class Car:
+
+    #Parameterized Constructor
+
+    def __init__(self,Colour,Model):
+        self.colour = Colour
+        self.model = Model
+        print("Adding new data_1 to database")
+
+c1 = Car("Red","BMW")
+print(c1.colour)
+print(c1.model)
+ 
+       
+class subject:
+
+    #Non-parameterized (User-defined) Constructor
+
+    def __init__(self):
+        self.name = "Dhanush"
+        self.age = "18"
+        print("Adding new data_2 to database")
+        
+
+s1 = subject()
+print(s1.name)
+print(s1.age)
+
+Output
+Adding new data to database
+Red
+BMW
+Dhanush
+18
+
+
+class subject:
+    # No __init__() defined → Python adds a default one automatically   #Default Constructor
+    name = "Dhanush"
+    age = "18"
+
+# Object creation still works
+s1 = subject()
+print(s1.name)
+print(s1.age)
+
+
+
+3.Can you explain class attribute and object attribute with example?
+
+ans-
+
+prog:
+
+class Student:
+    college = "The Oxford College of Engineering"   #class attribute.
+    def __init__(self):
+        self.name = "Dhanush"
+        self.college = "RV College"  #RV college will be printed because object attr has higher precedence than class attr.
+
+s1 = Student()
+print(s1.name,"is a good buy from college",s1.college)
+
+class attribute - The value of a class attribute is common to all the instances of that class.
+object attribute - The value of an object attribute is specific to only that particular instance of the class.
+
+
+4.What is a method in class? Explain with example?
+
+ans-
+
+A method is a function defined inside a class that performs an action using the object’s data or without it.
+It should always have parameter self whether we use it or not.
+
+Key:- self refers to the current object (instance) of the class.
+
+prog:
+
+class Student:
+    def hello(self):
+        print("Hello Students")
+        self.marks = 65
+        return self.marks
+
+s1 = Student()  
+print("Your class average marks is",s1.hello())
+
+
+Output
+
+Hello Students
+Your class average marks is 65
+
+
+
+5.Create student class that takes name and marks of three subjects as arguments in constructor, Then create a method to print the average? (Pass arguments in the form of list)
+
+ans-
+
+prog:
+
+class Student:
+    def __init__(self,name,marks):
+        self.name = name
+        self.marks = marks
+
+    def calc(self):
+        sum = 0
+        for i in marks:
+            sum = sum + i
+
+        return sum 
+    
+marks = [55,65,75]
+s1 = Student("Dhanush",marks)
+print(s1.name,"has got an avg marks of",s1.calc()/3)
+
+
+Output
+
+Dhanush average marks is 65.0
+
+Note:- 
+
+#Inside a method, you can’t use class or object attributes directly by name, because Python treats them as local variables unless accessed with self or the class name.
+#class and objects attributes are not referred as local or global variables.
+
+
+6. what is a static method in python? Explain with example?
+
+ans-
+
+A static method is a method defined inside a class that does not use self or cls, 
+does not depend on object or class attributes.
+It is defined using the @staticmethod decorator and 
+can be called without creating an object.
+
+prog:
+
+class Subject:
+
+    @staticmethod
+    def new(a,b):
+        sum = a+b
+        return sum
+    
+print("ans is",Subject.new(2,3))
+
+
+x25x.OOPS - Abstraction and Encapsulation questions
+
+1.What is abstraction explain with an example?
+
+ans-
+
+Formal definition - Hiding the implementation details of the class and showing only the essential features to the user is called abstraction.
+
+Real world example - Abstraction means that if a user is driving a car and wants to apply the brakes, simply displaying the brake pedal is enough. 
+                     The user only needs to press the pedal to stop the car—they don’t need to know how the braking system works or how it is connected to the car.
+
+
+prog - 
+
+
+class Car:    
+
+    def __init__(self,breaks):
+        self.breaks = False
+        print("Pls apply the break",self.breaks)
+    
+    def break_func(self):
+        self.breaks = True
+        print("You have successfully applied break by pressing",self.breaks)
+    
+    
+s1 = Car("Breaks")
+s1.break_func()
+
+
+
+Output
+
+Pls apply the break False
+You have successfully applied break by pressing True
+
+
+
+2.What is encapsulation? Explain with an example?
+
+ans-
+
+Formal definition - Encapsulation is the concept of grouping related data and methods together within a class and protecting the data from outside interference.
+
+                   
+Real world example - For example, in a university, if we want to store student data, we can create a Student class and store each student's related data like name, course, and year  together within a class.
+
+
+class Student:
+
+
+class Student:
+    def __init__(self, name, roll_no, subject, marks):
+        self.name = name 
+        self.roll_no = roll_no
+        self.subject = subject   
+        self.marks = marks
+        self.__college = "Oxford"  
+        print("Student data stored")
+        print(self.name, "of roll number", self.roll_no, "is in stream", self.subject, "from the college", self.__college)
+        
+        
+name = "Dhanush"
+roll_no = 9
+subject = "Science"
+marks = 100
+s1 = Student(name, roll_no, subject, marks)
+
+
+
+3.Create account class with 2 attributes - balance and account number.Create methods debit,credit for printing the balance?
+
+
+ans-
+
+
+prog:
+
+class Account:
+    def __init__(self,acc_no,bal):
+        self.acc_no = acc_no
+        self.bal = bal
+    
+    def deb(self,a):
+        if a >self.bal or a < 0:
+            print("Invalid Entry: ")
+        else:
+            self.bal = self.bal - a
+            print("From the account",self.acc_no,"an amount of",a,"as been debited, available balance is",self.bal)
+
+    def cred(self,b):
+        if  b < 0:
+            print("Invalid Entry: ")
+        else:
+            self.bal = self.bal + b
+            print("From the account",self.acc_no,"an amount of",b,"as been credited, available balance is",self.bal)
+
+
+a1 = Account("CNB00FC",30000)
+val = input("Enter C for credit or D debit:")
+if val == "C":
+    b = int(input("Enter amount to credit: "))
+    a1.cred(b)
+elif val == "D":
+    a = int(input("Enter amount to debit: "))
+    a1.deb(a)
+else:
+    print("Enter valid option")
+
+
+Output
+
+Enter C for credit or D debit:C
+Enter amount to credit: 30000 
+From the account CNB00FC an amount of 30000 as been credited, available balance is 60000
+
+
+
+x26x.OOPS - Basic Questions (Part-2)
+
+1.what are private attributes and methods? Explain with example? #key - private means it comes first ( __ in front)
+
+ans-
+
+Attributes and methods which can be accessed only within the class and are not accessible from outside the class.
+
+
+Prog:
+
+class Student:
+    
+    __name = "Dhanush"
+
+    def __new_func(self,course):
+        self.course = course
+        print(self.__name,"studies at course",self.course)
+  
+    def call(self):
+        self.__new_func("B.E")
+  
+
+a1 = Student()
+a1.call()
+
+
+2.What is a class method(cls)? Explain with example?
+
+ans-
+
+A @classmethod is a decorator used to define a method that receives the class (cls) as the first argument, allowing it to access or modify class-level attributes. - own
+
+class Class_func:
+    name = "Sachin"
+    
+    @classmethod
+    def class_method(cls):
+        cls.name = "Dhanush"
+
+
+a = Class_func()
+a.class_method()
+print(a.name)
+
+
+Output
+
+Dhanush
+
+
+3.What is property decorator? Explain with example? #key property - CU (calculated and updated)
+
+ans-
+
+The @property decorator in Python lets you use a method like an attribute. It is used for attributes whose values need to be calculated and updated before use.
+
+
+class percentage_cal:
+    def __init__(self,maths,phy,chem):
+        self.maths = maths
+        self.phy = phy
+        self.chem = chem
+        
+    @property
+    def percentage(self):
+        return  str((((self.maths+self.phy+self.chem)/300)*100) )+ "%"
+
+a = percentage_cal(44,55,66)
+
+print(a.percentage)
+a.maths = 0
+print(a.percentage)
+
+Output 
+
+55.00000000000001%
+40.33333333333333%
+
+
+4.Define a Circle class to create a circle with radius r using the constructor.
+  Define an Area() method of the class which calculates the area of the circle.
+  Define a Perimeter() method of the class which allows you to calculate the perimeter of the circle.
+
+ans-
+
+class Circle:
+
+    def __init__(self,radius):
+        self.radius = radius
+
+    def area(self):
+        area_val = 3.14 * (self.radius ** 2)
+        return area_val
+
+    
+    def perimeter(self):
+        per_val = 2 * self.radius * 3.14
+        return per_val
+    
+
+c = Circle(4)
+print("Area of circle in is",c.area(),"Perimeter of circle in is",c.perimeter())
+
+Output
+
+Area of circle in is 50.24 Perimeter of circle in is 25.12
+
+
+x27x.OOPS Inheritance and Polymorphism questions
+
+
+1.What is inheritance? Explain with an example? Also what is super function?
+
+ans-
+
+Definition - Inheritance is the mechanism where attributes and methods of the parent class are inherited and reused by the child class. It allows code reusability.
+
+There are three types of inheritance 
+>Single Inheritance
+>Multi-level Inheritance
+>>Multiple Inheritance
+
+
+Real world example -
+
+For example, in real life, children inherit certain characteristics from their parents, 
+such as hair color, skin tone, and eye color. Additionally, children possess their own unique attributes, including their name, height, and date of birth.
+
+
+Prog:
+
+class Parent:
+    def __init__(self):
+        self.skin_tone = "brown"
+        self.hair_colour = "black"
+        self.eye_colour = "blue"
+
+    def inherited(self):
+        print("Characteristics of parent has been inherited")
+
+class Child(Parent):
+    def __init__(self):
+
+        super().__init__()
+        self.name = "Dhanush"
+        self.DOB = "2000,march"
+        self.height = 5.11
+
+a = Child()
+print(a.skin_tone)
+print(a.hair_colour)
+print(a.eye_colour)
+
+a.inherited()
+
+print(a.name)
+print(a.DOB)
+print(a.height)
+
+Output
+
+
+brown
+black
+blue
+Characteristics of parent has been inherited
+Dhanush
+2000,march
+5.11
+
+
+Super function - If a child class has attributes or methods with the same names as those in its parent class, 
+                 the child's versions will override the parent's. However, by using the super() function, we can still access and execute the parent class's methods.
+
+
+2.What is polymorphism? Explain with an example?
+
+ans-
+
+Definition - Polymorphism in Python means methods or attributes can have the same name but also can behave differently depending on the object that is calling them.
+
+Real world definition  - For example both audi and bmw class will be having same method or attribute called speed based on which object is called it the value of speed changes (Own)
+
+prog:
+
+class Audi:
+    def speed(self):
+        print("Audi speed is 240 km/h")
+
+class BMW:
+    def speed(self):
+        print("BMW speed is 250 km/h")
+
+# Creating objects
+a = Audi()
+b = BMW()
+
+# Calling the same method on different objects
+a.speed()   # Output: Audi speed is 240 km/h
+
+b.speed()   # Output: BMW speed is 250 km/h
+
+
+
+x28x.Operator overloading questions
+
+1.What is operation overloading?
+
+ans-
+
+Definition - Operator overloading in Python is a feature that allows you to redefine the behavior of built-in operators (+, -, *, etc.) for user-defined objects by implementing special methods like __add__(), __sub__(), and __mul__(). 
+
+
+2.How does the program overload the + operator to enable addition of Point objects?
+
+ans-
+
+prog:
+
+class Point:
+    def __init__(self,x,y):
+        self.x = x
+        self.y = y
+
+    def ans(self):
+        print(self.x,",",self.y)
+
+
+    def __add__(self,b):
+        var1 = self.x+b.x
+        var2 = self.y+b.y
+        return Point(var1,var2)
+    
+p1 = Point(1,2)
+p2 = Point(3,5)
+
+p3 = p1+p2
+p3.ans()
+
+
+Output
+
+4 , 7
+
+
+Instead of __add__ we can also use __sub__, __mul__, __truediv__ and __mod__ as per our needs
+
+
+
+
+
+

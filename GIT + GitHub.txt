@@ -1,0 +1,308 @@
+INDEX
+
+1.What is GIT? - x1x
+2.What is GitHub? - x2x
+3.What is Git Bash? - x3x
+4.What is Git configuration? - x4x
+5.Clone and Status? - x5x
+6.What is add and commit? - x6x
+7.What is push? - x7x
+8.What are the basic Git Workflow commands? - x8x
+9.How do u find a hidden files and folders? - x9x
+10.What is init command in Git? - x10x
+11.How to add local repo in your pc to GitHub? - x11x
+12.What is branch in Git? Explain the various commands? - x12x
+13.How do you merge feature branch code in your local repo with main branch and push to GitHub? - x13x
+14.What are the reset commands in git? - x14x
+15.What is fork? - x15x
+
+
+x1x.What is GIT? - Same definition
+
+ans-
+
+Git is a free and open-source version control system that helps developers track changes in their code. (Tool)
+
+
+x2x.What is GitHub? - Same definition
+
+ans-
+
+Website that allows developers to store, collaborate and manage there code using GIT.
+
+
+x3x.What is Git Bash?
+
+ans-
+
+Git Bash is a terminal for Windows that lets you interact with Git using Git commands and use Unix/Linux-style commands.
+
+
+x4x.What is Git configuration?
+
+ans-
+
+Git configuration is the process of setting your name and email in Git (on your local system) so GitHub can identify who made each commit.
+It’s also used to define preferences (like your default editor or how Git handles line endings) to control how Git behaves on your system or in specific projects.
+
+Git configurations are as follows - Same definition key remember - (Global user)
+
+git config --global user.name "Your Name"
+git config --global user.email "your@email.com"
+git config --list #Lists all Git configuration settings currently active on your system.
+
+
+x5x.Clone and Status?
+
+ans-
+
+Clone - 
+
+Downloads a project (repository) from GitHub (or any remote) to your computer.
+Making a full copy of someone else's code to your local machine so you can work on it.
+
+.git folder is included
+Git is already set up to track changes
+Don't need to add and commit again if no changes are made.
+
+syntax - git clone https://github.com/username/project.git     #adds folders to the current folder in VS code.
+
+
+Status -
+
+What it does: Shows the current state of your project (which files are changed, staged, or untracked).
+Types of status are:-
+
+modified #when you change a file
+unmodified #when your code same as it was in repository
+staged  #when you add but did not commit still.
+untracked #when u add a new file to the repository
+
+syntax - git status
+
+
+x6x.What is add and commit?
+
+ans- 
+
+add - It is used to stage newly added, changed and deleted files before giving commit.
+
+syntax -
+
+git add main.py       # modified file
+git add helper.py     # new file
+git rm old.py         # deleted file
+
+or use 
+
+git add . #stages all the added and updated files or git add -A #stages all the added, updated and removed files.
+
+
+commit - A commit in Git is used to save the progress or changes made to the code, 
+         creating a checkpoint that allows developers to track modifications and revert to previous versions if needed.
+
+syntax - 
+
+git commit -m "message"
+
+
+x7x.What is push?
+
+ans-
+
+used to upload local repo content to remote repo(GitHub repo)
+
+
+x8x.What are the basic Git Workflow commands?
+
+ans-
+
+Your cd (current directory) should be inside the root folder of your Git repo when you run Git commands like push, add, commit, etc.
+
+syntax -
+
+git clone <repo-url>
+git status
+git add -A (Stages even deleted files) or git add .
+git commit -m "your message"
+git push origin main or git push -u origin main (If we use -u, we don’t need to specify the repository name and branch name each time.)
+
+definitions from above
+
+
+x9x.How do u find a hidden files and folders?
+
+ans - 
+
+syntax -
+
+ls -a
+
+x10x.What is init command in Git?
+
+ans-
+
+init - git init is used to convert a normal folder into a Git repository by creating a hidden .git folder, which stores all the tracking and version history.
+
+syntax-
+
+git init
+ 
+
+x11x.How to add local repo in your pc to GitHub?
+
+ans-
+
+# Typical flow
+git init
+git add -A or git add .
+git commit -m "message"
+git remote add origin <url> #links a remote GitHub repo to your local Git project and names it origin - links
+git push -u origin main #push your current branch to GitHub specified branch (When you add -u, Each time you don't need to specify remote repo name and branch main) 
+
+
+x12x.What is branch in Git? Explain the various commands? key - (branch - checkout,-b)
+
+ans-
+
+Branch - In Git, a branch is like a separate workspace or copy of the project where you can make changes and try new ideas without affecting the main project. 
+
+branch commands - 
+
+# List all local branches
+git branch
+
+# Create a new branch
+git branch <branch-name>
+
+# Switch to a branch
+git checkout <branch-name>
+
+# Merge a branch into the current branch
+git merge <branch-name>
+
+# Create and switch to a new branch
+git checkout -b <branch-name>
+
+# Delete a local branch
+git branch -d <branch-name>
+
+
+x13x.How do you merge feature branch code in your local repo with main branch and push to GitHub? (Before merging all the branches should be staged and commit)
+
+ans-
+
+# Step 1: Go to main branch
+git checkout main
+
+# Step 2: Pull latest main from GitHub (update your local main)
+git pull origin main or git pull (git pull - GitHub branch will be default branch as your local repo current branch, git pull origin main - when you want to pull a particular branch to your current branch)
+
+# Step 3: Switch to your feature branch
+git checkout feature/your-branch-name 
+
+# Step 4: Merge the updated main into your branch
+git merge main
+
+# Step 5
+git commit -m "Resolved merge conflicts from main"
+
+# Step 6
+git push origin feature/your-branch-name
+
+
+Note:- (In GitHub)
+Go to your repository.
+Switch to your feature branch.
+Click "Compare & pull request".
+Target should be : base = main, compare = feature/your-branch-name
+Add title + description → Submit Pull Request.
+Your senior will review and approve.
+
+
+x14x.What are the reset commands in git?  Note :- (git reset and similar commands are mainly for managing your local Git: )
+
+ans-
+
+>> git reset
+
+Definition: Unstages files that were added using git add, but keeps your changes.
+
+syntax- 
+
+git add file.py        # file is staged
+git reset              # file is now unstaged (but changes are still there)
+
+
+>> git reset HEAD~1
+
+Definition: Removes the last commit, keeps your code changes, and unstages them.
+
+syntax- 
+
+# You had committed a file
+git commit -m "wrong code"
+
+# Undo that commit
+git reset HEAD~1
+
+
+>> git reset hash (for multiple commits)
+
+git reset <hash> removes all commits after that hash and keeps the code changes unstaged in your working directory.
+
+
+syntax- 
+
+git reset 2b3c4d5e
+
+
+git reset #It is used to un stage the files
+git reset HEAD~1 #It removes the last commit and un stages the files 
+git reset hash #It removes all the commits after the hash and unstages the code 
+git reset --hard hash #removes all commits after the specified hash and deletes the code changes after that point permanently.
+
+
+
+x15x.What is fork?
+
+ans-
+
+A fork is a GitHub feature that lets you create a copy of someone else’s repository in your own GitHub account, so you can make changes independently without affecting the original project.
+
+
+(Note:-)
+Basic Directory commands(Windows)
+
+cd
+#cd lets you move into a folder that’s inside your current folder.
+
+dir
+# Lists all files and folders in the current directory.
+
+cd ..
+# Moves one level up to the parent directory.
+
+cd \
+# Goes to the root directory of the current drive (e.g., C:\).
+
+cd C:\Users\Dhanush\Projects
+# Jumps directly to the specified folder path.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
